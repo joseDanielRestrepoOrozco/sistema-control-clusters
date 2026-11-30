@@ -1,0 +1,4 @@
+[wokwi]
+version = 1
+firmware = "build/arduino.avr.mega/clusters.ino.hex"
+elf = "build/arduino.avr.mega/clusters.ino.elf"

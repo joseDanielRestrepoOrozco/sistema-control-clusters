@@ -1,0 +1,306 @@
+{
+  "version": 2,
+  "skills": {
+    "arduino-cli-skill": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/arduino-cli-skill/SKILL.md",
+      "computedHash": "2dbd5349535e67b1466523017e19a0dbd01b5e83a04e22dd333c96f12a1b32ea"
+    },
+    "arduino-code-generator": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/arduino-code-generator/SKILL.md",
+      "computedHash": "a454d6df7b1b48a9043c1b54ab7e7da7f4a47ebe92eca84a16f819f13cbb186d"
+    },
+    "arduino-project-builder": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/arduino-project-builder/SKILL.md",
+      "computedHash": "7e40cc2e4ea64cedfe8f97fe7ac7a4fa20325ee456c1e04feead4843795a6179"
+    },
+    "arduino-serial-monitor": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/arduino-serial-monitor/SKILL.md",
+      "computedHash": "03d8d7ff649daffe47a5779b42b897d356729f023fd9b85f2ccee5bb5ddb48ae"
+    },
+    "arduino-workflow-router": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/arduino-workflow-router/SKILL.md",
+      "computedHash": "04244a87dc55abe7c655a7eda8831b5f0deb26283d81a9e469e1ce5d89d8ed45"
+    },
+    "battery-selector": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/battery-selector/SKILL.md",
+      "computedHash": "79598026333a34534dbcd26a1dd510b5ef2b05d12b6d4d85d669f736fae50960"
+    },
+    "board-selection": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/board-selection/SKILL.md",
+      "computedHash": "896c9ac2bc5f7f2592d67324d4dc14a03c63b4b9f67301580ecef27b364a459a"
+    },
+    "board-support": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/board-support/SKILL.md",
+      "computedHash": "e2096c91aa0be9da3fc127153fd008c23912153d5d829bac6532c4392cd916d2"
+    },
+    "bom-generator": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/bom-generator/SKILL.md",
+      "computedHash": "284e78fb25bcd12605d8519a82a6c07e6f3c3b99030609791a17e48b33c97439"
+    },
+    "boot-flash-recovery": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/boot-flash-recovery/SKILL.md",
+      "computedHash": "e5165401850d9da654597d6669e17b9f852258c0c2348079fa3e9772333e98b7"
+    },
+    "bus-debugging": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/bus-debugging/SKILL.md",
+      "computedHash": "defb26e28b2b5e8f49d2540ea62b593b9fda1a88367becc050871ab3fc003024"
+    },
+    "circuit-debugger": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/circuit-debugger/SKILL.md",
+      "computedHash": "625fea4ce6c9513981dea329206ec20ab5b9d3edd3d248c9774635ee777ac3cf"
+    },
+    "code-review-facilitator": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/code-review-facilitator/SKILL.md",
+      "computedHash": "04a3ef210482bf27bf275b694d675576f19caef6a673b7b64fd47132ad22ef5a"
+    },
+    "datasheet-interpreter": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/datasheet-interpreter/SKILL.md",
+      "computedHash": "4c163c0161cbc08884676447dd047157c84cb639fa60e6655959272dcd04dad5"
+    },
+    "embedded-build-workflow": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/embedded-build-workflow/SKILL.md",
+      "computedHash": "4b43ebb5442708ce31245ecfd3834dba5a037b502c029c90cd6de70e34da3b72"
+    },
+    "embedded-project-loop": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/embedded-project-loop/SKILL.md",
+      "computedHash": "417b6fd13bbb55a828785fddd3a861a95409a802b2ceeefa881a35b2c28cdec5"
+    },
+    "enclosure-designer": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/enclosure-designer/SKILL.md",
+      "computedHash": "f8ace12eb7426f39eefb1fe0dc05a9d77f026fc8b4caaddeb889d150ce8884c4"
+    },
+    "error-message-explainer": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/error-message-explainer/SKILL.md",
+      "computedHash": "1d7e781b83c9e5c5b9e759c8537303016f6256a57688fb7eb495047e51c84699"
+    },
+    "fault-forensics": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/fault-forensics/SKILL.md",
+      "computedHash": "dbb028278b5db0a25243209fc87cc015893c4575d15fb0f9c15e3504896e7d62"
+    },
+    "field-power-and-connectivity-triager": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/field-power-and-connectivity-triager/SKILL.md",
+      "computedHash": "8582c20bcaacbaeadec4279b21e3094a352b8e44faa524f02e844b8e39ebe7af"
+    },
+    "freertos-patterns": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/freertos-patterns/SKILL.md",
+      "computedHash": "eec5b681b1d1ec458a87edd079bda2584db959a79df42a1a725e32c59b6ed031"
+    },
+    "hardware-tdd": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/hardware-tdd/SKILL.md",
+      "computedHash": "de012b84e187424d2b6b1001e3d61d8e3b81283d22c516b3ddecc4ca9165db1f"
+    },
+    "i2c-bringup-diagnostician": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/i2c-bringup-diagnostician/SKILL.md",
+      "computedHash": "af38ecc2a2dc298d27dacca6f6d886cde2d0bfbbb36b63c6fa33db47662220a2"
+    },
+    "library-selection": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/library-selection/SKILL.md",
+      "computedHash": "ea876117da0a5a73f3a0d977909ff8cf1b3900755abafa4a893aa96d79e729d7"
+    },
+    "memory-budgeting": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/memory-budgeting/SKILL.md",
+      "computedHash": "10e83cc8410e33fe1976f546daf6f6df929486c6c5c57000d57a61309fbfb60a"
+    },
+    "memory-timing-debugging": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/memory-timing-debugging/SKILL.md",
+      "computedHash": "0d721cb6fd89bd92531ed7b28407b969935cb781cfe9532c22c5f30a2dbefba1"
+    },
+    "mermaid-diagram-generator": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/mermaid-diagram-generator/SKILL.md",
+      "computedHash": "3796f72c3f2255bf9272f6bab5e4c4f8d61bc37219dcb80a9d194f3ef06162db"
+    },
+    "micropython-development": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/micropython-development/SKILL.md",
+      "computedHash": "6e8b5e8c913de6d01ed3eece56db6e93b5fc9f27b86ebffb371c5157fb27fa38"
+    },
+    "non-blocking-patterns": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/non-blocking-patterns/SKILL.md",
+      "computedHash": "e24b76f3be40526776ff4e40e16c5f94f24fc858bbfbd5f6c2c46f3139163c79"
+    },
+    "ota-deployment-guardian": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/ota-deployment-guardian/SKILL.md",
+      "computedHash": "7e5412a2580248ff2ab2aeaf0c38c9899a7b1431058268427b4d32b917d17f3f"
+    },
+    "pico-sdk-development": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/pico-sdk-development/SKILL.md",
+      "computedHash": "a3691d8566b6d0c47223ae23728685ff675797d32f4413ec177821ee1c37b00c"
+    },
+    "pin-assignment": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/pin-assignment/SKILL.md",
+      "computedHash": "83b778b9f582bcd42a531873ba0bb7b9b83555b2ffa567cd4b883e0f0e9d49e2"
+    },
+    "power-budget-calculator": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/power-budget-calculator/SKILL.md",
+      "computedHash": "0c9c12153f033a42801de85dde0970f5b34d8063d1a0cf8d327721bc1f3aa667"
+    },
+    "probe-debugging": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/probe-debugging/SKILL.md",
+      "computedHash": "646d5ea6916590d636ecff4085d7cb52f7948dee272648ded15884902296c5e0"
+    },
+    "readme-generator": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/readme-generator/SKILL.md",
+      "computedHash": "9a5dc0307594bea0ebba6d33937cb02558f4f06ffed277a9048547e5a8a52368"
+    },
+    "realtime-control-design": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/realtime-control-design/SKILL.md",
+      "computedHash": "81aa694c50144f0c65f1a00c5484d40ba8efc292e79940cb5651fac907a38063"
+    },
+    "sensor-calibration-workbench": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/sensor-calibration-workbench/SKILL.md",
+      "computedHash": "a42cda717ff79fc2a3635afec119dcc48eadea692d3feee1db543847039d8030"
+    },
+    "sensor-signal-filtering": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/sensor-signal-filtering/SKILL.md",
+      "computedHash": "a4f3e70d2fddaa3ce998ac52b505f9a6b94704d8579b70b64eeab488aae7a164"
+    },
+    "stm32-development": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/stm32-development/SKILL.md",
+      "computedHash": "2806a331b99f3fc58382ea3b5f7907c1adcbd25b370ff9fa9d82094283d72bd7"
+    },
+    "usb-debugging": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/usb-debugging/SKILL.md",
+      "computedHash": "270c052a85b1c547876dfd76e30973fbdfcc6ea1c4a09a384522853b9dc64f02"
+    },
+    "wireless-telemetry": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/wireless-telemetry/SKILL.md",
+      "computedHash": "c90af4ee338809dd0b95a23c666aabf4b3e3031682bdc2555c182ba502ab49dc"
+    },
+    "wiring-safety-check": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/wiring-safety-check/SKILL.md",
+      "computedHash": "7f2b8206225c98d71577092066046444d5a11ee885770d3c198f5bc713bddcc5"
+    },
+    "zephyr-development": {
+      "source": "wedsamuel1230/embedded-engineering-skills",
+      "commit": "869710ec3b9a40a4f14615b68ca1f1d3dfc88323",
+      "sourceType": "github",
+      "skillPath": "skills/zephyr-development/SKILL.md",
+      "computedHash": "be4c27180e6068060be51a4666930c1eab46f56b938e9cb5734834eade09c73c"
+    }
+  }
+}

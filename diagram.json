@@ -1,0 +1,262 @@
+{
+  "version": 1,
+  "author": "clusters",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-mega",
+      "id": "mega",
+      "top": 201.4,
+      "left": -14.8,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-breadboard",
+      "id": "bb1",
+      "top": -99,
+      "left": -6.8,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-vcc",
+      "id": "psu5v",
+      "top": -133.64,
+      "left": 748.8,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gnd",
+      "id": "psuGnd",
+      "top": -115.2,
+      "left": 787.2,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-text",
+      "id": "psuLabel",
+      "top": -182.4,
+      "left": 700.8,
+      "attrs": { "text": "HW-050100U6W\n5.0V DC  1.0A" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "railLabel",
+      "top": -124.8,
+      "left": 182.4,
+      "attrs": { "text": "Rail + (roja): fuente externa   Rail - : GND comun   Mega 5V: solo sensores" }
+    },
+    {
+      "type": "wokwi-ds18b20",
+      "id": "temp1",
+      "top": 3.4,
+      "left": 41.2,
+      "attrs": { "temperature": "24" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rPullup",
+      "top": -53.65,
+      "left": 57.6,
+      "rotate": 90,
+      "attrs": { "value": "4700" }
+    },
+    {
+      "type": "wokwi-pir-motion-sensor",
+      "id": "pir1",
+      "top": -130.4,
+      "left": 137.02,
+      "attrs": { "delayTime": "3" }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "mq7",
+      "top": 26.3,
+      "left": 230.2,
+      "attrs": { "value": "80" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "mq7Label",
+      "top": 105.6,
+      "left": 220.8,
+      "attrs": { "text": "MQ-7 AO" }
+    },
+    {
+      "type": "wokwi-rgb-led",
+      "id": "rgb1",
+      "top": 15.6,
+      "left": 340.4,
+      "attrs": { "common": "cathode" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rRed",
+      "top": -53.65,
+      "left": 336,
+      "rotate": 90,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rGreen",
+      "top": -53.65,
+      "left": 364.8,
+      "rotate": 90,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rBlue",
+      "top": -53.65,
+      "left": 393.6,
+      "rotate": 90,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-slide-switch",
+      "id": "mag1",
+      "top": 42.8,
+      "left": 464.6,
+      "attrs": { "bounce": "0" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "magLabel",
+      "top": 105.6,
+      "left": 432,
+      "attrs": { "text": "KY-021 iman\nON=puerta cerrada" }
+    },
+    {
+      "type": "wokwi-relay-module",
+      "id": "fanDrv",
+      "top": 249.8,
+      "left": 700.8,
+      "attrs": { "transistor": "pnp" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "npnLabel",
+      "top": 220.8,
+      "left": 700.8,
+      "attrs": { "text": "Driver ventilador\nWokwi no tiene 2N2222\nRelé = NPN low-side" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "fanLed",
+      "top": 351.6,
+      "left": 887,
+      "attrs": { "color": "cyan", "label": "FAN 5V 100mA" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rFan",
+      "top": 369.6,
+      "left": 816,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "servo1",
+      "top": 377.2,
+      "left": 580.8,
+      "attrs": { "horn": "double" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "servoLabel",
+      "top": 480,
+      "left": 576,
+      "attrs": { "text": "SG90 puerta  (VCC = PSU)" }
+    },
+    {
+      "type": "wokwi-relay-module",
+      "id": "relay1",
+      "top": 249.8,
+      "left": 912,
+      "attrs": { "transistor": "pnp" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "rackLed",
+      "top": 351.6,
+      "left": 1094.6,
+      "attrs": { "color": "green", "label": "LUZ / RACKS" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rRack",
+      "top": 369.6,
+      "left": 1023.6,
+      "attrs": { "value": "220" }
+    }
+  ],
+  "connections": [
+    [ "psu5v:VCC", "bb1:tp.50", "red", [ "v0" ] ],
+    [ "psuGnd:GND", "bb1:tn.50", "black", [ "v0" ] ],
+    [ "mega:GND.1", "bb1:bn.1", "black", [ "v-19.2", "h-76.8", "v-192" ] ],
+    [ "mega:5V", "bb1:bp.1", "orange", [ "v-28.8", "h-86.4", "v-182.4" ] ],
+    [ "bb1:tn.1", "bb1:bn.2", "black", [ "v0" ] ],
+    [ "bb1:tp.1", "bb1:tp.26", "red", [ "v-19.2", "h153.6", "v19.2" ] ],
+    [ "bb1:tn.1", "bb1:tn.26", "black", [ "v-28.8", "h153.6", "v28.8" ] ],
+    [ "bb1:bp.1", "bb1:bp.26", "orange", [ "v19.2", "h153.6", "v-19.2" ] ],
+    [ "bb1:bn.1", "bb1:bn.26", "black", [ "v28.8", "h153.6", "v-28.8" ] ],
+
+    [ "temp1:VCC", "bb1:bp.6", "orange", [ "v0" ] ],
+    [ "temp1:GND", "bb1:bn.5", "black", [ "v0" ] ],
+    [ "temp1:DQ", "bb1:8t.e", "green", [ "v0" ] ],
+    [ "rPullup:1", "bb1:8t.a", "", [ "$bb" ] ],
+    [ "rPullup:2", "bb1:tp.6", "orange", [ "h0" ] ],
+    [ "mega:22", "bb1:8t.d", "green", [ "v38.4", "h-230.4", "v-384" ] ],
+
+    [ "pir1:VCC", "bb1:bp.16", "orange", [ "v0" ] ],
+    [ "pir1:GND", "bb1:bn.17", "black", [ "v0" ] ],
+    [ "pir1:OUT", "mega:2", "blue", [ "v57.6", "h-211.2" ] ],
+
+    [ "mq7:VCC", "bb1:bp.25", "orange", [ "v0" ] ],
+    [ "mq7:GND", "bb1:bn.27", "black", [ "v0" ] ],
+    [ "mq7:SIG", "mega:A0", "gold", [ "v76.8", "h192" ] ],
+
+    [ "rgb1:COM", "bb1:bn.36", "black", [ "v0" ] ],
+    [ "rgb1:R", "bb1:36b.f", "red", [ "v0" ] ],
+    [ "rgb1:G", "bb1:38b.f", "green", [ "v0" ] ],
+    [ "rgb1:B", "bb1:40b.f", "blue", [ "v0" ] ],
+    [ "rRed:1", "bb1:36b.j", "", [ "$bb" ] ],
+    [ "rRed:2", "bb1:36t.a", "", [ "$bb" ] ],
+    [ "rGreen:1", "bb1:38b.j", "", [ "$bb" ] ],
+    [ "rGreen:2", "bb1:38t.a", "", [ "$bb" ] ],
+    [ "rBlue:1", "bb1:40b.j", "", [ "$bb" ] ],
+    [ "rBlue:2", "bb1:40t.a", "", [ "$bb" ] ],
+    [ "mega:5", "bb1:36t.e", "red", [ "v19.2", "h201.6", "v-307.2" ] ],
+    [ "mega:6", "bb1:38t.e", "green", [ "v28.8", "h211.2", "v-316.8" ] ],
+    [ "mega:8", "bb1:40t.e", "blue", [ "v38.4", "h220.8", "v-326.4" ] ],
+
+    [ "mag1:2", "bb1:50t.e", "violet", [ "v0" ] ],
+    [ "mag1:1", "bb1:bn.49", "black", [ "v0" ] ],
+    [ "mega:3", "bb1:50t.d", "violet", [ "v48", "h288" ] ],
+
+    [ "mega:7", "fanDrv:IN", "cyan", [ "h67.2", "v19.2" ] ],
+    [ "fanDrv:VCC", "bb1:tp.45", "red", [ "h-19.2", "v-230.4" ] ],
+    [ "fanDrv:GND", "bb1:tn.46", "black", [ "h-9.6", "v-211.2" ] ],
+    [ "fanDrv:COM", "bb1:tp.48", "red", [ "h38.4", "v-240" ] ],
+    [ "fanDrv:NO", "rFan:1", "cyan", [ "h19.2", "v57.6" ] ],
+    [ "rFan:2", "fanLed:A", "cyan", [ "h0" ] ],
+    [ "fanLed:C", "bb1:tn.49", "black", [ "v38.4", "h-96" ] ],
+
+    [ "servo1:PWM", "mega:9", "orange", [ "h-38.4", "v-19.2" ] ],
+    [ "servo1:V+", "bb1:tp.40", "red", [ "h19.2", "v-384" ] ],
+    [ "servo1:GND", "bb1:tn.41", "black", [ "h9.6", "v-364.8" ] ],
+
+    [ "mega:10", "relay1:IN", "limegreen", [ "h192", "v38.4" ] ],
+    [ "relay1:VCC", "bb1:tp.42", "red", [ "h-48", "v-230.4" ] ],
+    [ "relay1:GND", "bb1:tn.43", "black", [ "h-38.4", "v-211.2" ] ],
+    [ "relay1:COM", "bb1:tp.44", "red", [ "h57.6", "v-240" ] ],
+    [ "relay1:NO", "rRack:1", "limegreen", [ "h19.2", "v57.6" ] ],
+    [ "rRack:2", "rackLed:A", "limegreen", [ "h0" ] ],
+    [ "rackLed:C", "bb1:tn.47", "black", [ "v38.4", "h-192" ] ]
+  ],
+  "serialMonitor": {
+    "display": "auto",
+    "newline": "lf",
+    "convertEol": true
+  }
+}

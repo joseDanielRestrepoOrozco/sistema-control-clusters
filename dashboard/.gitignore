@@ -1,0 +1,6 @@
+web/node_modules
+web/dist
+python/.venv
+python/**/__pycache__
+.env
+*.pyc

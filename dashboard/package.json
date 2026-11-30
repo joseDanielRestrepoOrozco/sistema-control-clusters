@@ -1,0 +1,11 @@
+{
+  "name": "cluster-dashboard",
+  "private": true,
+  "workspaces": [
+    "web"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev --workspace web",
+    "dev:gateway": "cd python && python3 -m uvicorn serial_gateway.app:app --host 127.0.0.1 --port 8766 --reload"
+  }
+}
