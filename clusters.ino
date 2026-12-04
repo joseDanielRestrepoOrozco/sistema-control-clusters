@@ -20,7 +20,7 @@ const uint8_t SERVO_PIN = 9;     // SG90 signal: Mega digital pin 9
 const uint8_t BUZZER_PIN = 10;   // Active 5 V buzzer I/O (HIGH = on)
 
 // Temperature control
-const float FAN_ON_TEMP_C = 25.0;
+const float FAN_ON_TEMP_C = 29.0;
 const float FAN_OFF_TEMP_C = 23.0;  // Hysteresis prevents rapid switching
 
 // Provisional ADC threshold; tune using the Serial Monitor and your MQ-7 module.
